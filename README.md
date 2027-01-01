@@ -186,7 +186,7 @@ Learnova/
 ![Login Page](screenshots/login-page.png)
 
 ### 3. Instructor Dashboard
-![Instructor Dashboard](screenshots/instructor.png)
+![Instructor Dashboard](screenshots/Instructor.png)
 
 ### 4. Course Creation
 ![Course Creation](screenshots/course-creation.png)
@@ -198,7 +198,7 @@ Learnova/
 ![Modules and Lessons](screenshots/modules-lessons.png)
 
 ### 7. Lesson Management
-![Lessons](screenshots/lessons.png)
+![Lessons](screenshots/Lessons.png)
 
 ### 8. Uploaded Course
 ![Uploaded Course](screenshots/uploaded-course.png)
