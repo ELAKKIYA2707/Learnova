@@ -180,35 +180,30 @@ Learnova/
 
 ## 📸 Application Screenshots
 
-Screenshots of the Learnova application can be found in the `screenshots` folder.
+### Landing Page
+![Learnova Landing Page](screenshots/landing-page.png)
 
-| Page | Screenshot |
-|---|---|
-| Landing Page | `landing-page.png` |
-| Login Page | `login-page.png` |
-| Instructor Dashboard | `instructor-dashboard.png` |
-| Course Creation | `course-creation.png` |
-| Course Modules | `course-modules.png` |
-| Modules and Lessons | `modules-lessons.png` |
-| Lesson Management | `lessons.png` |
-| Course Learning Page | `course-learning.png` |
+### Login Page
+![Learnova Login Page](screenshots/login-page.png)
 
-### Screenshot Gallery
+### Instructor Dashboard
+![Instructor Dashboard](screenshots/instructor.png)
 
-Add your actual PNG images to the `screenshots` folder and use the following Markdown to display them:
-
-```markdown
-![Landing Page](screenshots/landing-page.png)
-
-![Login Page](screenshots/login-page.png)
-
+### Course Creation
 ![Course Creation](screenshots/course-creation.png)
 
-![Course Modules](screenshots/course-modules.png)
+### Uploaded Course
+![Uploaded Course](screenshots/uploaded-course.png)
 
+### Course Modules
+![Course Modules](screenshots/course-module.png)
+
+### Modules and Lessons
 ![Modules and Lessons](screenshots/modules-lessons.png)
 
+### Lesson Management
 ![Lesson Management](screenshots/lessons.png)
+
 ```
 
 ---
