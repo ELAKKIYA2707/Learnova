@@ -180,28 +180,28 @@ Learnova/
 ## 📸 Application Screenshots
 
 ### 1. Landing Page
-![Landing Page](screenshots/Landing.Page.png)
+![Landing Page](screenshots/landing-page.png)
 
 ### 2. Login Page
-![Login Page](screenshots/Login.page.png)
+![Login Page](screenshots/login-page.png)
 
 ### 3. Instructor Dashboard
-![Instructor Dashboard](screenshots/Instructor.png)
+![Instructor Dashboard](screenshots/instructor.png)
 
 ### 4. Course Creation
-![Course Creation](screenshots/course%20creation.png)
+![Course Creation](screenshots/course-creation.png)
 
 ### 5. Course Modules
-![Course Modules](screenshots/Course%20module.png)
+![Course Modules](screenshots/course-module.png)
 
 ### 6. Modules and Lessons
-![Modules and Lessons](screenshots/Modules%26lesson.png)
+![Modules and Lessons](screenshots/modules-lessons.png)
 
 ### 7. Lesson Management
-![Lessons](screenshots/Lessons.png)
+![Lessons](screenshots/lessons.png)
 
 ### 8. Uploaded Course
-![Uploaded Course](screenshots/uploaded%20course.png)
+![Uploaded Course](screenshots/uploaded-course.png)
 
 ---
 
